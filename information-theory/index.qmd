@@ -1,0 +1,20 @@
+---
+title: "Information theory"
+subtitle: "Phase 1"
+---
+
+Entropy and KL divergence underlie almost everything later in the plan. KL divergence defines variational inference and the free energy principle, and Kolmogorov complexity extends Shannon's ideas.
+
+## Reading
+
+| Book | Chapters | Notes |
+|:--|:--|:--|
+| MacKay, *Information Theory, Inference, and Learning Algorithms* | 1–2, 4–5, 8 | [Ch. 1](mackay/ch01.qmd) |
+| Cover & Thomas, *Elements of Information Theory* | 2 | [Ch. 2](cover-thomas/ch02.qmd) |
+
+## Milestones
+
+- [ ] Prove Gibbs' inequality without looking
+- [ ] Prove the data-processing inequality without looking
+- [ ] Write entropy and mutual-information estimators, and run them on a public dataset ([capstone](capstone/index.qmd))
+- [ ] Explain it back: "What is information, and why is KL divergence not a distance?"
