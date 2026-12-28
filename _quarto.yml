@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!templates/"
+
+website:
+  title: "Foundations of Intelligence"
+  site-url: https://edsonlimitless.github.io
+  description: "Edson's study notes, proofs and code on the mathematics of learning, inference and intelligence."
+  navbar:
+    left:
+      - text: Study
+        href: information-theory/index.qmd
+      - text: Posts
+        href: posts/index.qmd
+      - text: About
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/edsonlimitless
+        aria-label: GitHub
+  sidebar:
+    - id: information-theory
+      title: "Information theory"
+      style: docked
+      contents:
+        - text: Overview
+          href: information-theory/index.qmd
+        - section: "MacKay"
+          contents:
+            - information-theory/mackay/ch01.qmd
+        - section: "Cover & Thomas"
+          contents:
+            - information-theory/cover-thomas/ch02.qmd
+        - text: Capstone
+          href: information-theory/capstone/index.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    code-fold: show
+    code-tools: false
+
+crossref:
+  chapters: false
