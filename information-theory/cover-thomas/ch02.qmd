@@ -1,0 +1,32 @@
+---
+title: "Ch. 2: Entropy, relative entropy and mutual information"
+---
+
+*Not started.* The definitions below fix my notation.
+
+## Definitions and theorems, in my own words
+
+For a discrete random variable $X$ with distribution $p$, the entropy in bits is
+
+$$
+H(X) = -\sum_x p(x) \log_2 p(x).
+$$ {#eq-entropy}
+
+For distributions $p$ and $q$ on the same alphabet, the KL divergence is
+
+$$
+D(p \,\|\, q) = \sum_x p(x) \log_2 \frac{p(x)}{q(x)}.
+$$ {#eq-kl}
+
+::: {#thm-gibbs}
+## Gibbs' inequality
+$D(p \,\|\, q) \ge 0$, with equality if and only if $p = q$.
+:::
+
+::: {.proof}
+*To be written.*
+:::
+
+## Problems
+
+## Open questions
