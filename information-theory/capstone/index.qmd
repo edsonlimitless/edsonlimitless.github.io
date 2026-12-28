@@ -1,0 +1,24 @@
+---
+title: "Capstone: entropy and mutual-information estimators"
+---
+
+*Not started.* I'll write the estimators in Python and run them on a public dataset.
+
+As a check that code runs on this site, here is the entropy of a biased coin.
+
+```{python}
+#| label: fig-coin
+#| fig-cap: "A coin is most uncertain when it is fair: entropy peaks at 1 bit."
+import numpy as np
+import matplotlib.pyplot as plt
+
+p = np.linspace(0.001, 0.999, 500)
+H = -p * np.log2(p) - (1 - p) * np.log2(1 - p)
+
+fig, ax = plt.subplots(figsize=(6, 3.5))
+ax.plot(p, H)
+ax.set_xlabel("Probability of heads")
+ax.set_ylabel("Entropy (bits)")
+ax.set_ylim(0, 1.05)
+plt.show()
+```
