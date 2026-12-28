@@ -1,0 +1,8 @@
+---
+title: "About"
+toc: false
+---
+
+I'm Edson. I studied mathematics, and I work in business intelligence.
+
+This site is where I study what learning, inference and intelligence are in mathematical terms, and what the formal theories of brains and consciousness claim. The notes are for my own understanding, so expect mistakes. Corrections are welcome as [GitHub issues](https://github.com/edsonlimitless/edsonlimitless.github.io/issues).
