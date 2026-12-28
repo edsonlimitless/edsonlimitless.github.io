@@ -1,0 +1,28 @@
+---
+title: "My study plan: foundations of intelligence"
+description: "Six phases, from information theory to neuroscience, starting at three hours a week."
+date: 2026-12-29
+---
+
+I want to understand intelligence formally: what learning, inference and intelligence are in mathematical terms, then what the formal theories of brains and consciousness claim. After that, I'll move on to empirical and computational neuroscience.
+
+This is for my own understanding, not exam prep. I'll learn the math when a topic needs it, and I won't front-load it.
+
+## The arc
+
+1. Information theory
+2. Statistical learning theory
+3. Algorithmic information and universal intelligence
+4. The Bayesian brain and the free energy principle
+5. Formal theories of consciousness
+6. Empirical and computational neuroscience
+
+## How I study
+
+I'm starting at three hours a week: one session to read and restate every definition and theorem in my own words, and one to work problems, write proofs or code a small experiment.
+
+Each phase ends with a one-page "explain it back" note. If I can't write it, I haven't finished the phase.
+
+## First up
+
+I'm starting with [information theory](../../information-theory/index.qmd), because entropy and KL divergence underlie almost everything later.
