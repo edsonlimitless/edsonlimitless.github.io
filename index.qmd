@@ -1,0 +1,16 @@
+---
+title: "Foundations of Intelligence"
+toc: false
+listing:
+  contents: posts/*/index.qmd
+  sort: "date desc"
+  type: default
+  max-items: 5
+  fields: [date, title, description]
+---
+
+I'm Edson. I'm working through the mathematics of learning, inference and intelligence, one book at a time. This site holds my notes, proofs and code.
+
+**Now studying:** [Information theory](information-theory/index.qmd)
+
+## Latest posts
